@@ -55,3 +55,5 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 ![Pandas](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24257589_1607643422630232_107558175_n.png?oh=aff7a8bccfdd1a87e1e4ae602e99e6ab&oe=5A21F0A7)
 2. Instalación de Bokeh: Utilización de herramienta para graficar
 ![Bokeh](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24273080_1607643475963560_2040820472_n.png?oh=d43d67d6c26a173cf97c54e3f26bb67d&oe=5A231324)
+3. Instalación de Jupyter: Ejecutor
+![Jupyter](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24251757_1607676355960272_873370896_n.png?oh=2d81ea3de399e3a7c4a0ddb23a80cb79&oe=5A223F26)
