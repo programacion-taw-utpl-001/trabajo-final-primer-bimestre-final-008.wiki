@@ -51,3 +51,5 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 `Idioma: Español.`
 
 ## Proceso de intalaciòn
+1. Instalación Pandas
+![](/home/carolina/Imágenes)
