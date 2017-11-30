@@ -33,7 +33,7 @@ Bokeh es una biblioteca de visualización interactiva de Python que se dirige a 
 
 * ### Jupyter
 Jupyter es una aplicación Web que nos permite crear y compartir documentos que contienen código vivo, ecuaciones, textos, visualizaciones, etc. De esta forma se puede crear tutoriales interactivos, donde el lector pueda ir probando y comprobando, sin necesidad de instalar nada en su ordenador, aquellos conceptos o ejercicios que le vamos mostrando.
-
+![Jupyter](http://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1508152648/Jupyter-notebook-Definitive-Guide_ul01sa.png)
 
 ## Problemática
 ![LOGO - ECUADOR EN CIFRAS](https://ecuadorwillana.com/wp-content/uploads/2017/07/maxresdefault.jpg)
