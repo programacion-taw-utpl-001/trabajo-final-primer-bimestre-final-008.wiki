@@ -50,7 +50,7 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 `Version 1.1(año 2016).`
 `Idioma: Español.`
 
-## Proceso de intalaciòn herramientas
+## Proceso de intalación herramientas
 1. Instalación Pandas: Extracción de datos, filtro de datos.
 ![Pandas](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24257589_1607643422630232_107558175_n.png?oh=aff7a8bccfdd1a87e1e4ae602e99e6ab&oe=5A21F0A7)
 2. Instalación de Bokeh: Utilización de herramienta para graficar
