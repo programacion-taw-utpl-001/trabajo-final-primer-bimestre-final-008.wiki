@@ -45,7 +45,7 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 
 ***
 
-`Formato de la Base de Datos: csv.`
+`Formato de la Base de Datos encontrada: csv.`
 `Fecha de publicación Base de Datos: 30 de junio del 2017.`
 `Version 1.1(año 2016).`
 `Idioma: Español.`
