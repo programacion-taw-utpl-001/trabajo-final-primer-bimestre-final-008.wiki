@@ -23,7 +23,7 @@
 Representar gráficamente información para el análisis estadístico de la temática extraida de ECUADOR EN CIFRAS: _"Nacidos Vivos 2016"_ haciendo uso tanto de **pandas** como de **bokeh** y presentarlas en jupyter.
 
 ## Marco teórico
-
+![Pandas](https://www.google.com/search?q=pandas+python&client=ubuntu&hs=YKp&channel=fs&source=lnms&tbm=isch&sa=X&ved=0ahUKEwju1f3U3-bXAhUHKiYKHZunA7oQ_AUICigB&biw=1301&bih=673#imgrc=OZaZSCkgTyHH3M:)
 * ### Pandas
 Es un paquete de Python que proporciona estructuras de datos, Pandas proporciona herramientas que nos permite leer y escribir datos en diferentes formatos: CSV, Microsoft Excel, bases SQL y formato HDF5, seleccionar y filtrar de manera sencilla tablas de datos en función de posición, valor o etiquetas, manipulación de series temporales y hacer gráficas.
 
