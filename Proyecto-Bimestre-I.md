@@ -52,4 +52,4 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 
 ## Proceso de intalaciòn
 1. Instalación Pandas
-![](/home/carolina/Imágenes)
+![](/home/carolina/Imágenes/pandas.png)
