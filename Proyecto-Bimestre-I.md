@@ -29,6 +29,7 @@ Es un paquete de Python que proporciona estructuras de datos, Pandas proporciona
 
 * ### Bokeh
 Bokeh es una biblioteca de visualización interactiva de Python que se dirige a navegadores web modernos para su presentación. Su objetivo es proporcionar una construcción elegante y concisa de gráficos novedosos al estilo de D3.js y ampliar esta capacidad con interactividad de alto rendimiento en conjuntos de datos de gran tamaño o de transmisión. Bokeh puede ayudar a cualquiera que desee crear trazados interactivos, cuadros de mando y aplicaciones de datos de manera rápida y fácil.
+![Bokeh](https://i1.wp.com/flowingdata.com/wp-content/uploads/2013/11/Bokeh.png?fit=614%2C206&ssl=1)
 
 * ### Jupyter
 Jupyter es una aplicación Web que nos permite crear y compartir documentos que contienen código vivo, ecuaciones, textos, visualizaciones, etc. De esta forma se puede crear tutoriales interactivos, donde el lector pueda ir probando y comprobando, sin necesidad de instalar nada en su ordenador, aquellos conceptos o ejercicios que le vamos mostrando.
@@ -51,4 +52,3 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 
 ## Proceso de intalaciòn
 1. Instalación Pandas
-![](/home/carolina/Imágenes/pandas.png)
