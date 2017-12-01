@@ -62,3 +62,9 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 ![Bokeh](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24273080_1607643475963560_2040820472_n.png?oh=d43d67d6c26a173cf97c54e3f26bb67d&oe=5A231324)
 3. Instalación de Jupyter: Ejecutor
 ![Jupyter](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24251757_1607676355960272_873370896_n.png?oh=2d81ea3de399e3a7c4a0ddb23a80cb79&oe=5A223F26)
+
+## Propuesta de Visualización
+* Gráfica 1
+* Gráfica 2
+* Gráfica 3
+* Gráfica 4
