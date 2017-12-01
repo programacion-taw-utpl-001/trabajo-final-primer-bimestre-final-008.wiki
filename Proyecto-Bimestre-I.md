@@ -66,6 +66,7 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 ## Propuesta de Visualización
 * Gráfica 1
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24257533_724508811072589_324183763_n.png?oh=788bc14345cd950270049bc2202fac10&oe=5A2377FA)
+
 * Gráfica 2
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24209161_724508801072590_1004262603_o.png?oh=bb315429be740e4a02279b9638bd5ded&oe=5A237E14)
 * Gráfica 3
