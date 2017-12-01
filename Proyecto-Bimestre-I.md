@@ -25,7 +25,7 @@ Representar gráficamente información para el análisis estadístico de la tem�
 ## Marco teórico
 * ### Python
 Python es un lenguaje de programación poderoso y fácil de aprender. Cuenta con estructuras de datos eficientes y de alto nivel y un enfoque simple pero efectivo a la programación orientada a objetos. La elegante sintaxis de Python y su tipado dinámico, junto con su naturaleza interpretada, hacen de éste un lenguaje ideal para scripting y desarrollo rápido de aplicaciones en diversas áreas y sobre la mayoría de las plataformas.
-![](https://realpython.com/learn/python-first-steps/images/pythonlogo.jpg)
+![](http://txtbits.com/wp-content/uploads/2012/04/python-logo.png)
 
 * ### Pandas
 Es un paquete de Python que proporciona estructuras de datos, Pandas proporciona herramientas que nos permite leer y escribir datos en diferentes formatos: CSV, Microsoft Excel, bases SQL y formato HDF5, seleccionar y filtrar de manera sencilla tablas de datos en función de posición, valor o etiquetas, manipulación de series temporales y hacer gráficas.
