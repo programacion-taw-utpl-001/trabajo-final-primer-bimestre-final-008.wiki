@@ -92,6 +92,10 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 
 ![Anexo6](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24323821_1093962350740741_1287287756_o.jpg?oh=0b084cf4666dc8b8c5aa1a10017c9424&oe=5A253F65)
 
-
+## Bibliogrfía 
+1. [1] http://docs.python.org.ar/tutorial/3/real-index.html
+2. [2] https://pandas.pydata.org/pandas-docs/stable/
+3. [3] https://www.datacamp.com/community/blog/bokeh-cheat-sheet-python
+4. [4] https://www.datacamp.com/community/tutorials/tutorial-jupyter-notebook
 
 
