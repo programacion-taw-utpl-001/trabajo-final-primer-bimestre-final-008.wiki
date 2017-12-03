@@ -73,3 +73,21 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24197249_724508804405923_1999603796_o.png?oh=afe2eefb9c30f012f36fa68057bd0173&oe=5A248831)
 * Gráfica 4
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24282195_724508807739256_2131725623_n.png?oh=562dca78bf8558e88f52fbbaa9caf6f9&oe=5A247288)
+
+## Anexos
+ * Código de la primera gráfica
+![Anexo1](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24623672_1093962364074073_1677479052_o.jpg?oh=38e4009bc5fb9000f46af9882e432c6f&oe=5A25BA22)
+ * Código de la segunda gráfica
+![Anexo2](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24650995_1093962380740738_1207714663_o.jpg?oh=a42862d5a00df4c066b246ffca86b6f8&oe=5A25926A)
+ * Código de la tercera gráfica
+![Anexo3](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24324100_1093962370740739_315878498_o.jpg?oh=a7c0e8159f81648197de70901825b381&oe=5A2689AD)
+
+![Anexo4](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24323907_1093962374074072_1457615108_o.jpg?oh=2a11e10f7fffdaed4078041d8240a87c&oe=5A254B70)
+ * Código de la cuarta gráfica
+![Anexo5](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24623635_1093962377407405_1697032276_o.jpg?oh=eef9ea35ba891adb4433acc0bec5837c&oe=5A2539ED)
+
+![Anexo6](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24323821_1093962350740741_1287287756_o.jpg?oh=0b084cf4666dc8b8c5aa1a10017c9424&oe=5A253F65)
+
+
+
+
