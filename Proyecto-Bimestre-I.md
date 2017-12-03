@@ -63,6 +63,10 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 3. Instalación de Jupyter: Ejecutor
 ![Jupyter](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24251757_1607676355960272_873370896_n.png?oh=2d81ea3de399e3a7c4a0ddb23a80cb79&oe=5A223F26)
 
+## Otras herramientas utilizadas
+1. Uso de entorno virtual
+![entorno](https://scontent.floh1-1.fna.fbcdn.net/v/t34.0-12/24331283_1610701408991100_981301182_n.png?oh=bd836faf76c9122e1aa7f41d824e19f0&oe=5A270791)
+
 ## Propuesta de Visualización
 * Gráfica 1
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24257533_724508811072589_324183763_n.png?oh=788bc14345cd950270049bc2202fac10&oe=5A2377FA)
