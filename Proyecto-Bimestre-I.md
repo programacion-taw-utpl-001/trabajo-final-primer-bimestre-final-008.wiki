@@ -74,7 +74,7 @@ En la presente gráfica representa el número de bebes hombres y mujeres nacidos
 
 * Gráfica 2
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24209161_724508801072590_1004262603_o.png?oh=bb315429be740e4a02279b9638bd5ded&oe=5A237E14)
-En esta gráfica representa la cantidad de nacimientos que se han registrado por mes en dicho mes.
+En esta gráfica representa la cantidad de nacimientos que se han registrado por mes en dicho año, en donde se puede visualizar que en los meses Julio, Mayo y Agosto se han registrado mas nacimientos y que el mes de Febrero es el que tiene menos registros. 
 
 * Gráfica 3
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24197249_724508804405923_1999603796_o.png?oh=afe2eefb9c30f012f36fa68057bd0173&oe=5A248831)
