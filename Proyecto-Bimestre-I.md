@@ -70,13 +70,20 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 ## Propuesta de Visualización
 * Gráfica 1
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24257533_724508811072589_324183763_n.png?oh=788bc14345cd950270049bc2202fac10&oe=5A2377FA)
+En la presente gráfica representa el número de bebes hombres y mujeres nacidos vivos en el año 2016. En donde se puede vusualizar que en dicho año han nacido más hombres que mujeres, pero su diferencia es poca.
 
 * Gráfica 2
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24209161_724508801072590_1004262603_o.png?oh=bb315429be740e4a02279b9638bd5ded&oe=5A237E14)
+En esta gráfica representa la cantidad de nacimientos que se han registrado por mes en dicho mes.
+
 * Gráfica 3
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24197249_724508804405923_1999603796_o.png?oh=afe2eefb9c30f012f36fa68057bd0173&oe=5A248831)
+En esta grafica se representa la cantidad de inscripciones que se han registrado en 5 provincias especificas, en donde en cada provincia se especifica el número de inscripciones en tres meses que se han registrado durante ese año. 
+Podemos notar que los resultados que muestra la grafica es que en la provincia de Pichincha y en los meses de Julio, Febrero y Abril se han registrado más inscripciones.
+
 * Gráfica 4
 ![](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24282195_724508807739256_2131725623_n.png?oh=562dca78bf8558e88f52fbbaa9caf6f9&oe=5A247288)
+En está gráfica se puede ver la edad de las mujeres embarazadas de 22, 29 y 45 y su nivel de instrucción o educación: Secundaria, Centro de Alfabetizacion, Educación media y bachillerato, Ciclo Post. Bachillerato, Primaria y Postgrado,los resultados que genera la grafica es que se han registrado más mujeres embarazadas con nivel de educación: Secundaria, en donde aproximadamente 2000 mujeres tienen 22 años, 1400 de 29 años y una mínima cantidad de mujeres con 45 años y con nivel de educación Postgrado, se han registrado menos mujeres embarazadas.
 
 ## Anexos
  * Código de la primera gráfica
