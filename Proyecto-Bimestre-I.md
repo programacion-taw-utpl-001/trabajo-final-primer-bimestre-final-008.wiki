@@ -94,17 +94,25 @@ Podemos notar que según la gráfica, existen más mujeres embarazadas con nivel
 
 ## Anexos
  * Código de la primera gráfica
-![Anexo1](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24623672_1093962364074073_1677479052_o.jpg?oh=38e4009bc5fb9000f46af9882e432c6f&oe=5A25BA22)
+![1](https://scontent.fgye1-1.fna.fbcdn.net/v/t35.0-12/24623672_1093962364074073_1677479052_o.jpg?oh=44f5aadd3f48ece38f404b995c5ed83a&oe=5A2905E2)
  * Código de la segunda gráfica
-![Anexo2](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24650995_1093962380740738_1207714663_o.jpg?oh=a42862d5a00df4c066b246ffca86b6f8&oe=5A25926A)
+![2](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24550243_1093962380740738_1207714663_n.jpg?oh=3c9bc67af5590fb5bd47bec88de206b3&oe=5A28B600)
+
  * Código de la tercera gráfica
 ![Anexo3](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24324100_1093962370740739_315878498_o.jpg?oh=a7c0e8159f81648197de70901825b381&oe=5A2689AD)
 
-![Anexo4](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24323907_1093962374074072_1457615108_o.jpg?oh=2a11e10f7fffdaed4078041d8240a87c&oe=5A254B70)
- * Código de la cuarta gráfica
-![Anexo5](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24623635_1093962377407405_1697032276_o.jpg?oh=eef9ea35ba891adb4433acc0bec5837c&oe=5A2539ED)
+![3](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24726613_1093962374074072_1457615108_n.jpg?oh=13e005b0c586bf43a52a522ebe4c1995&oe=5A28A233)
 
-![Anexo6](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24323821_1093962350740741_1287287756_o.jpg?oh=0b084cf4666dc8b8c5aa1a10017c9424&oe=5A253F65)
+
+ * Código de la cuarta gráfica
+![4](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24282376_1093962377407405_1697032276_n.jpg?oh=3d97ab0849ac990270d0b794377214eb&oe=5A290684)
+
+![4](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24204989_1093962350740741_1287287756_n.jpg?oh=64c3dc9f11af3e44d7f46e212552ca50&oe=5A288D20)
+
+* Código de la quinta gráfica
+
+* Código de la sexta gráfica
+
 
 ## Bibliografía 
 1. [1] http://docs.python.org.ar/tutorial/3/real-index.html
