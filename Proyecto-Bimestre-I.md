@@ -90,7 +90,11 @@ Podemos notar que según la gráfica, existen más mujeres embarazadas con nivel
 
 * Gráfica 5
 ![](https://scontent.floh1-1.fna.fbcdn.net/v/t34.0-12/24824247_725851637604973_2032896408_n.png?oh=5439f4f638379c72e8ca4ec615b1a71e&oe=5A2821E4)
+Está gráfica representa la etnia y el estado civil de la madre, en donde se puede visualizar que existen más mujeres embarazadas de etnia mestiza solteras, y pocas mujeres que separadas y sin información.
+
 * Gráfica 6
+![](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24740602_726075287582608_1978968716_n.png?oh=94db082f4bd7fcdb9da3680f074bb4d5&oe=5A28D327)
+Esta gráfica representa la talla y el peso de cada bebe, en donde podemos notar que más bebes de talla: 50cm pesan 3400g.
 
 ## Anexos
  * Código de la primera gráfica
