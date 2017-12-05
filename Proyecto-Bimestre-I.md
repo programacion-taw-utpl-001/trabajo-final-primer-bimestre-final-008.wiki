@@ -55,6 +55,7 @@ Base de Datos Tomada de la siguiente dirección: [Nacimientos Y Defunciones](htt
 `Version 1.1(año 2016).`
 `Idioma: Español.`
 ![csv](https://scontent.floh1-1.fna.fbcdn.net/v/t34.0-12/24550560_1612204772174097_1017285173_n.png?oh=c683ae03e87a90180384bacd50300001&oe=5A283077)
+![datos](https://scontent.floh1-1.fna.fbcdn.net/v/t35.0-12/24650729_1612209288840312_1305926914_o.png?oh=46fa7bc3676bcd66002f311c2c6ade4f&oe=5A29112D)
 
 ## Herramientas Utilizadas
 1. Instalación Pandas: Extracción de datos, filtro de datos.
