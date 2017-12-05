@@ -114,9 +114,10 @@ Esta gráfica representa la talla y el peso de cada bebe, en donde podemos notar
 ![4](https://scontent.fgye1-1.fna.fbcdn.net/v/t34.0-12/24204989_1093962350740741_1287287756_n.jpg?oh=64c3dc9f11af3e44d7f46e212552ca50&oe=5A288D20)
 
 * Código de la quinta gráfica
+![](https://scontent.fatf1-1.fna.fbcdn.net/v/t34.0-12/24891609_726150447575092_1305069327_n.png?oh=bf268a8e78aebc49da0eb0bbeb5928d4&oe=5A29B05D)
 
 * Código de la sexta gráfica
-
+![](https://scontent.fatf1-1.fna.fbcdn.net/v/t34.0-12/24740375_726150444241759_1468049014_n.png?oh=472bf957a793a98413c196534c9b2333&oe=5A29B7F7)
 
 ## Bibliografía 
 1. [1] http://docs.python.org.ar/tutorial/3/real-index.html
